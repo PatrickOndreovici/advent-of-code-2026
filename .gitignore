@@ -1,0 +1,17 @@
+# Advent of Code puzzle inputs (do not publish personal inputs)
+**/input.txt
+
+# Go build & test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
