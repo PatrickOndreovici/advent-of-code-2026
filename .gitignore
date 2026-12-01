@@ -11,7 +11,8 @@
 *.out
 coverage.txt
 
-# IDE & OS
+# IDE, agent & OS
 .idea/
 .vscode/
 .DS_Store
+skills/
