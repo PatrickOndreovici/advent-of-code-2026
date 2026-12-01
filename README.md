@@ -10,9 +10,9 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 
 ## ⭐ Progress
 
-| Day | Stars | Part 1 | Part 2 |
-| :-: | :-: | :-: | :-: |
-| 01 | ⭐⭐ | [`part1.go`](day01/part1.go) | [`part2.go`](day01/part2.go) |
+| Day | Stars | Part 1 | Time (P1) | Part 2 | Time (P2) |
+| :-: | :-: | :-: | --: | :-: | --: |
+| 01 | ⭐⭐ | [`part1.go`](day01/part1.go) | `0.70 ms` | [`part2.go`](day01/part2.go) | `0.32 ms` |
 
 ## 📁 Structure
 
@@ -20,7 +20,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 advent-of-code-2026/
 ├── .github/workflows/ci.yml   # GitHub Actions (go build + go vet + go test)
 ├── day01/
-│   ├── main.go                # Entrypoint (calls part1 & part2)
+│   ├── main.go                # Entrypoint (runs & times part1 & part2)
 │   ├── part1.go               # Part 1 solution
 │   ├── part2.go               # Part 2 solution
 │   └── input.txt              # Personal puzzle input (gitignored)
@@ -34,7 +34,7 @@ advent-of-code-2026/
 ## 🚀 Usage
 
 ```bash
-# Run a specific day (runs Part 1 & Part 2)
+# Run a specific day (prints results & execution times for Part 1 & Part 2)
 make run DAY=01
 # or directly:
 go run ./day01
