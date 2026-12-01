@@ -14,6 +14,8 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 | :-: | :-: | :-: | --: | :-: | --: |
 | 01 | ⭐⭐ | [`part1.go`](day01/part1.go) | `0.70 ms` | [`part2.go`](day01/part2.go) | `0.32 ms` |
 
+*Timings measured on Apple M4 · macOS · Go 1.27 (`darwin/arm64`).*
+
 ## 📁 Structure
 
 ```text
