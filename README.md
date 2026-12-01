@@ -3,8 +3,7 @@
 ![Go Version](https://img.shields.io/badge/Go-1.27-00ADD8?style=flat&logo=go&logoColor=white)
 ![Stars](https://img.shields.io/badge/Stars%20%E2%AD%90-2%2F50-yellow?style=flat)
 ![Advent of Code](https://img.shields.io/badge/Advent%20of%20Code-2026-0f0f23?style=flat)
-<!-- Replace YOUR_USERNAME below after pushing to GitHub -->
-<!-- ![CI](https://github.com/YOUR_USERNAME/advent-of-code-2026/actions/workflows/ci.yml/badge.svg) -->
+[![CI](https://github.com/PatrickOndreovici/advent-of-code-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/PatrickOndreovici/advent-of-code-2026/actions/workflows/ci.yml)
 
 My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written in Go.
 
