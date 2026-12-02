@@ -1,7 +1,7 @@
 # 🎄 Advent of Code 2026
 
 ![Go Version](https://img.shields.io/badge/Go-1.27-00ADD8?style=flat&logo=go&logoColor=white)
-![Stars](https://img.shields.io/badge/Stars%20%E2%AD%90-2%2F50-yellow?style=flat)
+![Stars](https://img.shields.io/badge/Stars%20%E2%AD%90-4%2F50-yellow?style=flat)
 ![Advent of Code](https://img.shields.io/badge/Advent%20of%20Code-2026-0f0f23?style=flat)
 [![CI](https://github.com/PatrickOndreovici/advent-of-code-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/PatrickOndreovici/advent-of-code-2026/actions/workflows/ci.yml)
 
@@ -12,6 +12,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 | Day | Stars | Part 1 | Time (P1) | Part 2 | Time (P2) |
 | :-: | :-: | :-: | --: | :-: | --: |
 | 01 | ⭐⭐ | [`part1.go`](day01/part1.go) | `0.70 ms` | [`part2.go`](day01/part2.go) | `0.32 ms` |
+| 02 | ⭐⭐ | [`part1.go`](day02/part1.go) | `0.30 ms` | [`part2.go`](day02/part2.go) | `0.23 ms` |
 
 *Timings measured on Apple M4 · macOS · Go 1.27 (`darwin/arm64`).*
 
